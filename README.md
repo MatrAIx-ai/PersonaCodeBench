@@ -166,6 +166,8 @@ For TB3 `risk-scorer-replay`, private persona grading restores the shipped `/app
 
 Its persona checker also stops observing a CLI call when a manifest-selected source is not a regular file, such as a directory in place of a CSV, as it already does for an unreadable thresholds file, instead of recording the resulting `IsADirectoryError` as incomplete observation. This corrects the task row, so its `content_sha256` changes.
 
+Seven other TB3 persona checkers rejected or could not grade valid work: `freecad-spring-clip`, `glycan-ms2-elucidation`, `layout-config-recreation`, `layout-config-recreation2`, `music-harmony`, `react-lead-form` and `takens-embedding-lean`. The harness corrects them when it materializes the task (`checker_corrections.py`). Each correction is bound to the checker's checksum and recorded in `asset-restoration.json`. The dataset, requirements and native tests are unchanged. Earlier results for these tasks should be graded again.
+
 ### Agent harnesses
 
 The selected row's `interaction.profile_id` chooses the scaffold automatically. Public profile names use benchmark names; SWE-bench Pro adds `mini` or `shell` to distinguish its two agent scaffolds. The `source_subset` field uses the same names:
