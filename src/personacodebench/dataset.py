@@ -96,6 +96,8 @@ def materialize(row, destination):
     if profile == 'terminal-bench-3':
         from .asset_restoration import restore_tb3_assets
         restore_tb3_assets(task, short)
+        from .checker_corrections import correct_tb3_checker
+        correct_tb3_checker(task, short)
         native['instruction']=row['native_task']['instruction']
         native['facts']=[{'id':f['fact_id'],'text':f['text']} for f in row['native_task']['facts']]
         binding.update(persona=persona,public_contract=native,opening_message=row['initial_message'],

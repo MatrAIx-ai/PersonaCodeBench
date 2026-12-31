@@ -25,7 +25,7 @@
     "swe-together": 4,
     "deep-swe": 28
   },
-  "runtime_sha256": "8219ddf5151c86f363d3e67004b438765002d7f2bf60a8a6b3ec17b5ea6835f6",
+  "runtime_sha256": "4cef11180ad8595e21c6d30ea1ff81b605f5cb854d102f22ca3d438e4f2b6da6",
   "scoring_entrypoint": "scripts/score.py",
   "evaluation_entrypoint": "personacodebench run",
   "batch_entrypoint": "scripts/evaluate.py",
